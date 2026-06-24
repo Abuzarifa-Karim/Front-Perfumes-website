@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Flight Booking</title>
+<style>
+body {
+  font-family: Arial;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  text-align: center;
+}
+.container {
+  background: white;
+  color: black;
+  padding: 20px;
+  margin: 50px auto;
+  width: 300px;
+  border-radius: 10px;
+}
+input, select {
+  width: 90%;
+  margin: 10px;
+  padding: 10px;
+}
+button {
+  padding: 10px;
+  width: 100%;
+  background: #0072ff;
+  color: white;
+  border: none;
+}
+</style>
+</head>
+<body>
+
+<h1>Book Your Flight</h1>
+
+<div class="container">
+  <input type="text" placeholder="From">
+  <input type="text" placeholder="To">
+  <input type="date">
+  <select>
+    <option>Economy</option>
+    <option>Business</option>
+  </select>
+  <button onclick="book()">Search</button>
+</div>
+
+<script>
+function book() {
+  alert("Flight booked successfully ✈️");
+}
+</script>
+
+</body>
+</html>
